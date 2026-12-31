@@ -2,6 +2,10 @@
 
 A two player Tic Tac Toe game built with React.
 
+## Live Link
+
+https://react-tic-tac-toe-olive.vercel.app
+
 ## Tech stack
 
 React 19, Vite, Tailwind CSS 4
@@ -26,10 +30,7 @@ React 19, Vite, Tailwind CSS 4
 You need Node.js 22.13+ and pnpm.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Tic-Tac-Toe-Game-.git
+git clone [https://github.com/HiteshChoudhary4554/Tic-Tac-Toe-Game-.git](https://github.com/HiteshChoudhary4554/Tic-Tac-Toe-Game-.git)
 cd Tic-Tac-Toe-Game-
 pnpm install
 pnpm dev
-```
-
-Open http://localhost:5173
